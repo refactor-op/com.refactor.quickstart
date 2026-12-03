@@ -8,7 +8,6 @@
 | --- | --- |
 | `com.refactor.busy-period` | https://github.com/refactor-op/com.refactor.busy-period |
 | `com.refactor.dynamics` | https://github.com/refactor-op/com.refactor.dynamics |
-| `com.refactor.fsm` | https://github.com/refactor-op/com.refactor.fsm |
 | `com.refactor.gas` | https://github.com/refactor-op/com.refactor.gas |
 | `com.refactor.pooling` | https://github.com/refactor-op/com.refactor.pooling |
 | `com.refactor.ugui.bounder` | https://github.com/refactor-op/com.refactor.ugui.bounder |
